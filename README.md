@@ -8,15 +8,26 @@
 
 [**Apri Le mie spese**](https://llancellotti12.github.io/le_mie_spese/)
 
-## Funzionalità principali
+## Funzionalità principali — versione 3.0
 
-- Registrazione di importo, categoria, data e descrizione facoltativa.
-- Creazione di categorie personalizzate.
-- Riepilogo mensile con totale complessivo, importi e percentuali per categoria.
-- Consultazione dello storico, con ricerca, filtri, modifica ed eliminazione delle spese.
-- Esportazione in CSV, compatibile con Excel.
-- Backup e ripristino dei dati tramite file JSON.
-- Salvataggio automatico sul dispositivo e supporto all'uso offline dopo il primo caricamento online, se la cache è disponibile.
+- Registrazione di entrate e uscite, importo, categoria, data, metodo di pagamento e descrizione facoltativi.
+- Categorie personalizzabili, modifica ed eliminazione dei movimenti.
+- Filtri temporali: oggi, ultimi 7 giorni, mese selezionato, mese precedente, anno corrente, tutto lo storico e intervallo personalizzato.
+- Ricerca per descrizione, categoria, tipo di movimento, importo e metodo di pagamento.
+- Dashboard con saldo del periodo, spese per categoria, grafico a ciambella, andamento degli ultimi 12 mesi, media giornaliera, numero di spese, tasso di risparmio e confronto tra periodi.
+- Budget mensili complessivi e per categoria, con disponibilità residua e indicazione dei superamenti.
+- Spese ricorrenti mensili, configurabili dalle impostazioni. Le scadenze maturate vengono registrate quando si apre l'app; non vengono effettuati pagamenti reali né inviate notifiche in background.
+- Esportazione CSV, backup e ripristino JSON (anche dalla versione 2.0).
+- Salvataggio locale e funzionamento offline dopo il caricamento online, se la cache è disponibile.
+
+## Aggiornamento dalla versione 2.0
+
+1. Dall'app già installata, aprire le impostazioni e salvare un backup JSON nell'app File o in un'altra posizione privata. Ripetere per ogni dispositivo utilizzato.
+2. Nello stesso repository GitHub, sostituire `index.html` e `sw.js` e aggiornare `README.md`. Mantenere invariati gli altri file, l'indirizzo e il manifest.
+3. Dopo la pubblicazione, chiudere le vecchie schede e riaprire l'app con Internet attivo. Verificare che in alto compaia `3.0` e che tutte le spese precedenti siano presenti. Se necessario, chiudere e riaprire di nuovo l'app.
+4. In caso di dati mancanti, ripristinare il backup JSON dalle impostazioni. Non cancellare l'app o i dati del browser per forzare l'aggiornamento.
+
+La versione 3.0 mantiene la chiave di memoria della versione 2.0 e legge i movimenti esistenti senza trasformarli in entrate. I nuovi campi sono separati; quando possibile viene conservata anche una copia locale dei dati originali. I backup non vanno mai pubblicati su GitHub. Non tornare alla versione 2.0 dopo aver registrato nuovi dati: non riconosce le nuove funzionalità.
 
 ## Installazione sul telefono
 
@@ -41,6 +52,7 @@ Le denominazioni delle opzioni possono variare a seconda del browser e della ver
 ## Privacy e salvataggio dei dati
 
 L'applicazione non richiede registrazioni, abbonamenti o collegamenti bancari. Le spese sono memorizzate localmente mediante `localStorage` e non vengono inviate a un server applicativo. GitHub Pages ospita soltanto i file dell'applicazione.
+
 I dati non si sincronizzano automaticamente tra dispositivi. La cancellazione dei dati del browser o dell'app, il cambio di telefono o la perdita del dispositivo possono comportare la perdita delle registrazioni. Si consiglia di esportare periodicamente un backup JSON e conservarlo in un luogo sicuro. **Non caricare backup o dati personali nel repository pubblico.**
 
 ## Tecnologie utilizzate
