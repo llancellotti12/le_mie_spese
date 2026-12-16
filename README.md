@@ -8,8 +8,9 @@
 
 [**Apri Le mie spese**](https://llancellotti12.github.io/le_mie_spese/)
 
-## Funzionalità principali — versione 3.0
+## Funzionalità principali — versione 4.0
 
+- Nuovo design blu petrolio e oro, tema chiaro/scuro/automatico, icone e colori personalizzabili, grafico interattivo con accesso ai movimenti.
 - Registrazione di entrate e uscite, importo, categoria, data, metodo di pagamento e descrizione facoltativi.
 - Categorie personalizzabili, modifica ed eliminazione dei movimenti.
 - Filtri temporali: oggi, ultimi 7 giorni, mese selezionato, mese precedente, anno corrente, tutto lo storico e intervallo personalizzato.
@@ -20,14 +21,14 @@
 - Esportazione CSV, backup e ripristino JSON (anche dalla versione 2.0).
 - Salvataggio locale e funzionamento offline dopo il caricamento online, se la cache è disponibile.
 
-## Aggiornamento dalla versione 2.0
+## Aggiornamento dalla versione 3.0 o 2.0
 
 1. Dall'app già installata, aprire le impostazioni e salvare un backup JSON nell'app File o in un'altra posizione privata. Ripetere per ogni dispositivo utilizzato.
-2. Nello stesso repository GitHub, sostituire `index.html` e `sw.js` e aggiornare `README.md`. Mantenere invariati gli altri file, l'indirizzo e il manifest.
-3. Dopo la pubblicazione, chiudere le vecchie schede e riaprire l'app con Internet attivo. Verificare che in alto compaia `3.0` e che tutte le spese precedenti siano presenti. Se necessario, chiudere e riaprire di nuovo l'app.
+2. Nello stesso repository GitHub, sostituire `index.html`, `sw.js`, `manifest.webmanifest`, `icon-192.png`, `icon-512.png` e `README.md`. Mantenere invariato l’indirizzo e l’identità del manifest.
+3. Dopo la pubblicazione, chiudere le vecchie schede e riaprire l'app con Internet attivo. Verificare che in alto compaia `4.0` e che tutte le spese precedenti siano presenti. Se necessario, chiudere e riaprire di nuovo l'app.
 4. In caso di dati mancanti, ripristinare il backup JSON dalle impostazioni. Non cancellare l'app o i dati del browser per forzare l'aggiornamento.
 
-La versione 3.0 mantiene la chiave di memoria della versione 2.0 e legge i movimenti esistenti senza trasformarli in entrate. I nuovi campi sono separati; quando possibile viene conservata anche una copia locale dei dati originali. I backup non vanno mai pubblicati su GitHub. Non tornare alla versione 2.0 dopo aver registrato nuovi dati: non riconosce le nuove funzionalità.
+La versione 4.0 mantiene la chiave di memoria della versione 2.0 e legge i movimenti esistenti senza trasformarli in entrate. Il formato dei movimenti, entrate, budget e ricorrenze resta invariato; il tema e gli stili delle categorie vengono salvati come campi aggiuntivi; quando possibile viene conservata anche una copia locale dei dati originali. I backup non vanno mai pubblicati su GitHub. Non tornare a versioni precedenti senza un backup. L’icona già installata potrebbe essere aggiornata dal sistema con ritardo o restare in cache. Non disinstallare l’app per forzarne il cambio.
 
 ## Installazione sul telefono
 
