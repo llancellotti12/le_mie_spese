@@ -1,0 +1,12 @@
+LE MIE SPESE — Versione 2
+
+INSTALLAZIONE SU IPHONE (web app gratuita, non App Store)
+1. Estrai lo ZIP sul Mac. Crea un repository pubblico gratuito su github.com (es. le-mie-spese).
+2. Carica i file estratti nella radice del repository: index.html, manifest.webmanifest, sw.js, icon-192.png, icon-512.png. Non caricare i backup personali. Il codice sarà pubblico, le spese rimangono nel browser.
+3. Settings > Pages > Source: Deploy from a branch > main > / (root) > Save. Quando compare l’indirizzo HTTPS, aprilo in Safari su iPhone.
+4. Tocca Condividi (o il menu di Safari) > Aggiungi alla schermata Home, attiva Apri come app web se presente, quindi Aggiungi.
+5. Apri l’icona dalla Home. Dopo il primo caricamento online, il programma può funzionare offline.
+
+UTILIZZO: Aggiungi una spesa con importo, categoria, data e descrizione facoltativa. Riepilogo: naviga tra i mesi con le frecce. Storico: cerca, filtra, modifica ed elimina. Impostazioni: CSV e backup JSON; il ripristino sostituisce tutti i dati previa conferma.
+
+PRIVACY: nessun server applicativo, account o sincronizzazione. I dati sono in localStorage. Il sito pubblico ospita solo il codice. Fai regolarmente un backup JSON e non pubblicarlo su GitHub. I dati possono essere persi cancellando i dati del sito, rimuovendo l’app o cambiando telefono. La versione HTML singola è utile per provare sul computer: l’apertura come file su iPhone non garantisce esecuzione e persistenza.
